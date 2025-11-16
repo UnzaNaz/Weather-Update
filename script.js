@@ -1,4 +1,4 @@
-const apiKey = "de298c66c3661a19c623e6e4f304ebfd";
+const apiKey = "";
 
 document.addEventListener("DOMContentLoaded", () => {
     const video = document.querySelector("video");
